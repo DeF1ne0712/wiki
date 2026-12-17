@@ -1,0 +1,101 @@
+/* Offline static-site adjustments for TAYZ wiki */
+#pt-createaccount,
+#pt-createaccount-2,
+#pt-login,
+#pt-login-2,
+#vector-user-links-dropdown,
+#p-vector-user-menu-overflow,
+#p-user-menu-anon-editor,
+#ca-edit,
+#ca-viewsource,
+#ca-history,
+#ca-talk,
+#ca-addsection,
+#vector-page-tools-dropdown,
+#vector-page-tools-pinned-container,
+#vector-appearance-dropdown,
+#vector-appearance-pinned-container,
+#p-tb,
+#p-cactions,
+#n-recentchanges,
+#n-randompage,
+#n-help-mediawiki,
+.mw-editsection,
+#footer-places-disclaimer,
+#footer-places-privacy {
+  display: none !important;
+}
+
+a[data-static-disabled="1"] {
+  cursor: default;
+  text-decoration: none;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+a.new[data-static-disabled="1"] {
+  color: #ba0000;
+  opacity: 0.8;
+}
+
+/* Client-side search dropdown hooked into Vector 2022 search box */
+#searchform {
+  position: relative;
+}
+
+.tayz-search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: #ffffff;
+  border: 1px solid #a2a9b1;
+  border-top: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  max-height: 380px;
+  overflow-y: auto;
+  display: none;
+  font-size: 14px;
+}
+
+.tayz-search-results.open {
+  display: block;
+}
+
+.tayz-search-item {
+  display: block;
+  padding: 8px 12px;
+  border-bottom: 1px solid #eaecf0;
+  color: #202122;
+  text-decoration: none;
+}
+
+.tayz-search-item:last-child {
+  border-bottom: none;
+}
+
+.tayz-search-item:hover,
+.tayz-search-item:focus {
+  background: #eaf3ff;
+  text-decoration: none;
+}
+
+.tayz-search-title {
+  font-weight: 600;
+  color: #3366cc;
+  margin-bottom: 2px;
+}
+
+.tayz-search-snippet {
+  font-size: 12px;
+  color: #54595d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tayz-search-empty {
+  padding: 10px 12px;
+  color: #72777d;
+}
